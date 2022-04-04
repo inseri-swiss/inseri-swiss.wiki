@@ -34,7 +34,8 @@ Template
 
 
 #### Bare Computing
-##### run python code
+##### run unmodified python code
+##### run modified python code
 ##### specify python dependencies
 ##### specify python version
 ##### run R code
