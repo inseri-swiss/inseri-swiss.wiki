@@ -15,8 +15,7 @@ ideas, concerns, ...
 Template
 > include wireframe/mockup (when it makes senes)!
 
-Title [est: xhours]
----
+**Title [est: xhours]**
 
 *As* `type of user`
 
