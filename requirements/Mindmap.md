@@ -2,4 +2,4 @@
 
 ideas, concerns, ...
 
-![mind map](mindmap.png)
+![mind map](requirements/mindmap.png)

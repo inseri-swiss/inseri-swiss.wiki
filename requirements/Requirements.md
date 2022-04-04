@@ -1,9 +1,3 @@
-## MindMap
-
-ideas, concerns, ...
-
-![mind map](mindmap.png)
-
 ## Non-functional requirements
 * How many concurrent users are expected?
 * How long can code be run (on server-side)?
