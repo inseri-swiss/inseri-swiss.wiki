@@ -1,7 +1,7 @@
 ## Actors
-* Publisher:
-    * puts out quantitative data with interactive widgets
-* Consumer: 
+* researcher:
+    * researcher publishes quantitative data with interactive widgets
+* scholar: 
     * finds data
     * tweaks parameters and re-runs the code
     * modifies code and re-runs the code
@@ -14,11 +14,19 @@
     * for free: 5x within 30min
     
 ## User stories overview
-- Run Python on Server
-    - run unmodified code
-    - run modified code
-    - specify dependencies
-    - specify version
+- Diagram
+    - configure line chart
+    - configure bar chart
+    - configure pie chart
+- Runtime Context - Python Server
+    - define files that are included
+    - define main code file
+        - (only main code file can be modified for re-run)
+    - define programming version
+    - define dependencies
+    - define parameters (static values which can be tweaked)
+    - define external input (external api)
+    - choose output as diagram
 - Dataset
     - create dataset
     - specify metadata
@@ -26,14 +34,7 @@
     - update version
     - view DOI
     - publish dataset
-- Runtime Context
-    - define files that are included
-    - define main code file
-    - define programming version
-    - define dependencies
-    - define parameters (static values which can be tweaked)
-    - define external input (external api)
-    - define how to display the output
+    - declare runtime contexts
 - File Repository
     - upload file
     - replace file
