@@ -4,3 +4,4 @@
 ## Requirements
 - [[Mindmap]]
 - [[Requirements]]
+    - [[Template|user story template]]
