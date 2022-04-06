@@ -44,3 +44,7 @@
     - login with switch eduid
 - Runtime Context - Python Browser
     - run python in browser
+
+
+## Domain model
+![domain model](requirements/domain-model.png)
