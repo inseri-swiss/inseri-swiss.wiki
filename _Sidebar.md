@@ -5,3 +5,4 @@
 - [[Mindmap]]
 - [[Requirements]]
     - [[Template|user story template]]
+- [[Non functional requirements]]

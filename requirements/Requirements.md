@@ -1,4 +1,4 @@
-## Inseri's Primary Goals
+## Inseri's primary goals
 * to publish scientific software online in following ways:
     * **open**
     * **citable**
@@ -6,7 +6,7 @@
     * **reproducible**
 * so that software can be re-used by any researcher effortlessly
 * pratical reproducibility: enabling others to reproduce results without difficulty [2]
-## Open Access Aim [1]:
+## Open-Access aim [1]:
 * to make scholarly literature *freely accessible* and *reusable* for everyone
 * that is, free of charge and, as far as possible, *free of technical* and *legal barriers*
 
@@ -22,14 +22,29 @@
     * tweaks parameters and re-runs the code
     * modifies code and re-runs the code
 
-## Non-functional requirements
-* How many concurrent users are expected?
-* How long can a code run (on server-side)?
-    * for free: max 1s
-* How many times can code be invoked (on server-side)?
-    * for free: 5x within 30min
+## [Draft 2] User stories overview
+* US1: actor logs in with email 
+* US2: actor logs in with switch eduid [optional]
+* US3: actor logs in with ORCID [optional]
+* US4: actor creates plain dataset
+* US5: actor creates dataset using git repository [optional]
+* US6: actor uploads files
+* US7: actor chooses license for description and data
+* US8: actor chooses license for software code
+* US9: actor specifies metadata
+* US10: actor writes description text
+* US11: actor visualizes static data with charts 
+* US12: actor visualizes code output with charts 
+* US13: actor publishes dataset
+* US14: actor updates dataset version
+* US15: visitor searches for any dataset
+* US16: visitor finds the dataset with search engines
+* US17: visitor copies a citable identifier of the dataset
+* US18: visitor runs the code and see the result
+* US19: visitor tweaks parameters and runs the code
+* US20: visitor modifies code and runs the code
 
-## [Draft 1] User stories overview (too much implementation-specific)
+## [Draft 1] User stories overview (too implementation-specific)
 - Code Block
     - write code
     - define output as diagram
@@ -61,11 +76,6 @@
 - Runtime Context - Python Browser
     - run python in browser
 
-
-## Domain model
-![domain model](requirements/domain-model.png)
-
-
-## good resources
+## References
 * [1] [open access network](https://open-access.network) 
-* [2] [binder 2.0](https://www.youtube.com/watch?v=KcC0W5LP9GM) youtube video
+* [2] [binder 2.0](https://www.youtube.com/watch?v=KcC0W5LP9GM) youtube video by Enthought
