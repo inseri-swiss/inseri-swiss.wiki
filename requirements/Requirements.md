@@ -1,8 +1,24 @@
+## Inseri's Primary Goals
+* to publish scientific software online in following ways:
+    * **open**
+    * **citable**
+    * **executable**
+    * **reproducible**
+* so that software can be re-used by any researcher effortlessly
+* pratical reproducibility: enabling others to reproduce results without difficulty [2]
+## Open Access Aim [1]:
+* to make scholarly literature *freely accessible* and *reusable* for everyone
+* that is, free of charge and, as far as possible, *free of technical* and *legal barriers*
+
 ## Actors
-* researcher (publisher):
-    * researcher publishes quantitative data with interactive widgets
-* scholar (consumer): 
-    * finds data
+* author:
+    * publishes scientific software
+    * publishes quantitative data with interactive widgets
+* visitor (unregistered): 
+    * finds publication
+    * tweaks parameters and re-runs the code with limited computing power
+    * modifies code and re-runs the code with limited computing power
+* user (registered)
     * tweaks parameters and re-runs the code
     * modifies code and re-runs the code
 
@@ -13,7 +29,7 @@
 * How many times can code be invoked (on server-side)?
     * for free: 5x within 30min
 
-## User stories overview
+## [Draft 1] User stories overview (too much implementation-specific)
 - Code Block
     - write code
     - define output as diagram
@@ -48,3 +64,8 @@
 
 ## Domain model
 ![domain model](requirements/domain-model.png)
+
+
+## good resources
+* [1] [open access network](https://open-access.network) 
+* [2] [binder 2.0](https://www.youtube.com/watch?v=KcC0W5LP9GM) youtube video
