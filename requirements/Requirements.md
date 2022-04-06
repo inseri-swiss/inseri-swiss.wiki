@@ -5,7 +5,7 @@
     * **executable**
     * **reproducible**
 * so that software can be re-used by any researcher effortlessly
-* pratical reproducibility: enabling others to reproduce results without difficulty [2]
+* practical reproducibility: enabling others to reproduce results without difficulty [2]
 ## Open-Access aim [1]:
 * to make scholarly literature *freely accessible* and *reusable* for everyone
 * that is, free of charge and, as far as possible, *free of technical* and *legal barriers*
