@@ -50,10 +50,10 @@ Invenio framework is used by many other projects and is built very modular. In a
 * Webassembly
     * enables to execute low-level code across different browsers
     * howevere, not every programming language can be run with webassembly
-    * with Pyodide, python code can be run on browser
+    * with [Pyodide](https://pyodide.org), python code can be run on browser
         * only some python packages with C-dependency are prebuilt (see [here](https://pyodide.org/en/stable/usage/packages-in-pyodide.html#packages-in-pyodide))
         * otherwise only pure python wheeled package can be used
-* Jupyter Project
+* [Jupyter Project](https://jupyter.org/)
     * enables to tell computational narrative, where the code is embedded in the story
     * it supports many programming languages
     * has big ecosystem
@@ -65,11 +65,29 @@ Invenio framework is used by many other projects and is built very modular. In a
         * mybinder.org turns git repo into publicly spawnable server instance
 
 ## Frontend Technologies
-* Angular / React
-* Nextjs / Gatsbyjs
-* Jupyter Voilà
-* Jupyterbook
-
+* typical single-page application (SPA)
+    * such as Angular / React
+    * initial load is slow
+    * but subsequent interaction is fast because only needed data is loaded
+    * CSR: client-side rendering
+* Server-side Renderer
+    * such as Nextjs / Gatsbyjs
+    * improves SEO
+    * initial load is fast
+    * rendering options [Gatsby Guide](https://www.gatsbyjs.com/docs/conceptual/rendering-options/), [Nextjs Guide](https://www.youtube.com/watch?v=eMwTEo6AjDc):
+        * SSR: server-side rendering
+        * SSG: server-side generator
+* [Jupyter Voilà](https://github.com/voila-dashboards/voila)
+    * transforms Jupyter notebooks into web applications
+    * [examples](https://voila-gallery.org/)
+    * it still requires Jupyter server
+* [Jupyterbook](https://jupyterbook.org/)
+    * not part of jupyter community
+    * similiar to gitbook, it turns jupyter notebook to static web pages
+    * executable content are run once at build time and the output are saved as static value
+    * [executable code cell](https://jupyterbook.org/interactive/thebe.html)
+        * it is an experimental feature
+        * it still requires Jupyter server
 ## Object Storage Technologies
 * cloud service
     * AWS S3, ...
