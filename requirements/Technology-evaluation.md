@@ -35,12 +35,34 @@ Dryad is built using Ruby on Rails and no one within the team has experience wit
 Invenio framework is used by many other projects and is built very modular. In addition, is uses python as programming language.
 
 ## Runtime Technologies
-* Microservice
-* Docker / Podman 
+* [Microservice](https://martinfowler.com/articles/microservices.html)
+    * Inseri uses this design pattern
+    * to provide multiple programming versions is difficult
+    * if one instance is run per programming language, this instance will be polluted with dependencies or dependency conflicts can occur.
+* Docker container
+    * Docker offers [Web API and Python/GO SDK](https://docs.docker.com/engine/api/)
+    * it requires a custom implementation so that
+        * a base image is fetched
+        * dependencies are installed
+        * source code is executed once
+        * the result is returned
+    * Podman can be run rootless
 * Webassembly
-    * Pyodide
+    * enables to execute low-level code across different browsers
+    * howevere, not every programming language can be run with webassembly
+    * with Pyodide, python code can be run on browser
+        * only some python packages with C-dependency are prebuilt (see [here](https://pyodide.org/en/stable/usage/packages-in-pyodide.html#packages-in-pyodide))
+        * otherwise only pure python wheeled package can be used
 * Jupyter Project
-    * jupyterHub / BinderHub
+    * enables to tell computational narrative, where the code is embedded in the story
+    * it supports many programming languages
+    * has big ecosystem
+    * JupyterLab/Jupyter Notebook requires a server instance in background (even if it's used locally)
+    * JupyterHub/BinderHub
+        * enables to spawn multiple computational environments (aka server instances)
+        * can be used without any technical setup
+        * ideally for companies, classrooms, research-lab
+        * mybinder.org turns git repo into publicly spawnable server instance
 
 ## Frontend Technologies
 * Angular / React
