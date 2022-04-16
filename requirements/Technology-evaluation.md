@@ -2,7 +2,7 @@
 * Backend: application which runs on server-side and handles business logic
 * Frontend: application which runs on client-side/browser and renders UI
 * Runtime: runtime platform for executing diverse programming languages
-* Object Storage: service that stores file as single object
+* Storage: service that stores large file as single object
 * Search Engine: software that offers full-text search
 
 ## Backend Technologies
@@ -49,7 +49,7 @@ Invenio framework is used by many other projects and is built very modular. In a
     * Podman can be run rootless
 * Webassembly
     * enables to execute low-level code across different browsers
-    * howevere, not every programming language can be run with webassembly
+    * however, not every programming language can be run with webassembly
     * with [Pyodide](https://pyodide.org), python code can be run on browser
         * only some python packages with C-dependency are prebuilt (see [here](https://pyodide.org/en/stable/usage/packages-in-pyodide.html#packages-in-pyodide))
         * otherwise only pure python wheeled package can be used
@@ -65,30 +65,60 @@ Invenio framework is used by many other projects and is built very modular. In a
         * mybinder.org turns git repo into publicly spawnable server instance
 
 ## Frontend Technologies
-* typical single-page application (SPA)
-    * such as Angular / React
+### Rendering Types
+* References [Gatsby Guide](https://www.gatsbyjs.com/docs/conceptual/rendering-options/), [Nextjs Guide](https://www.youtube.com/watch?v=eMwTEo6AjDc), [Vuejs Guide](https://vuejs.org/guide/scaling-up/ssr.html)
+* CSP: client-side rendering
     * initial load is slow
-    * but subsequent interaction is fast because only needed data is loaded
-    * CSR: client-side rendering
-* Server-side Renderer
-    * such as Nextjs / Gatsbyjs
-    * improves SEO
-    * initial load is fast
-    * rendering options [Gatsby Guide](https://www.gatsbyjs.com/docs/conceptual/rendering-options/), [Nextjs Guide](https://www.youtube.com/watch?v=eMwTEo6AjDc):
-        * SSR: server-side rendering
-        * SSG: server-side generator
+    * but subsequent interaction is fast because only needed content is loaded instead of loading entire website structure
+    * suboptimal for SEO because not all web crawlers are able to render SPA
+* SSR: server-side rendering
+    * initial content is faster visible
+    * it requires some computation power on server-side 
+    * the pages are rendered on each request
+    * ideally suited for dynamic content to display the most recent comment
+    * improved SEO because search engine crawlers direclty see the fully rendered page
+    * improved [Core Web Vitals](https://web.dev/vitals/) metrics
+* SSG: static site generation
+    * content are served in the fastest way
+    * the pages are rendered once at build time
+    * ideally suited for static content such as blogpost
+    * improved SEO because search engine crawlers direclty see the fully rendered page
+    * improved [Core Web Vitals](https://web.dev/vitals/) metrics
+    * each change on website structure requires to rebuild the pages
+    * build time
+        * ~ 50ms per page
+        * 1000 pages in ~ 50s
+        * 1 million pages in ~ 14h
+        * Zenodo has 2.4 million public records
+* DSG / ISR
+    * Gatsby-specific implementation: [DSG](https://www.gatsbyjs.com/docs/conceptual/rendering-options/#deferred-static-generation-dsg)deferred static generation
+    * nextjs-specific implementation: [ISR](https://vercel.com/docs/concepts/next.js/incremental-static-regeneration)incremental static regeneration
+    * a remedy for long build time with large no. of pages
+    * page is built once on request
+    * it makes the recent changes much sooner available without the need to rebuilt the entire website
+    * ISR uses [stale-while-revalidate](https://www.atatus.com/blog/next-js-incremental-static-regeneration/) caching mechanism. That means, the first visitor receives still the stale/old page and then build is triggered. Only 2nd visitor receives the newly generated page
+
+### Frameworks
+* single-page application (SPA)
+    * such as Angular / React / Vuejs
+    * CSR
+* higher-level frameworks
+    * such as Nextjs / Gatsbyjs / Nuxtjs
+    * optimized SSR, SSG
 * [Jupyter Voilà](https://github.com/voila-dashboards/voila)
+    * SSG
     * transforms Jupyter notebooks into web applications
     * [examples](https://voila-gallery.org/)
     * it still requires Jupyter server
 * [Jupyterbook](https://jupyterbook.org/)
-    * not part of jupyter community
-    * similiar to gitbook, it turns jupyter notebook to static web pages
-    * executable content are run once at build time and the output are saved as static value
+    * it is SSG and not a service like gitbooks
+    * it is not part of jupyter community
+    * it turns jupyter notebook to static web pages
+    * executable content can be embedded into content through [various techniques](https://jupyterbook.org/content/executable/index.html)
     * [executable code cell](https://jupyterbook.org/interactive/thebe.html)
         * it is an experimental feature
         * it still requires Jupyter server
-## Object Storage Technologies
+## Storage Technologies
 * cloud service
     * AWS S3, ...
 * switch object storage
