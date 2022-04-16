@@ -91,8 +91,8 @@ Invenio framework is used by many other projects and is built very modular. In a
         * 1 million pages in ~ 14h
         * Zenodo has 2.4 million public records
 * DSG / ISR
-    * Gatsby-specific implementation: [DSG](https://www.gatsbyjs.com/docs/conceptual/rendering-options/#deferred-static-generation-dsg)deferred static generation
-    * nextjs-specific implementation: [ISR](https://vercel.com/docs/concepts/next.js/incremental-static-regeneration)incremental static regeneration
+    * Gatsby-specific implementation: [DSG](https://www.gatsbyjs.com/docs/conceptual/rendering-options/#deferred-static-generation-dsg) deferred static generation
+    * nextjs-specific implementation: [ISR](https://vercel.com/docs/concepts/next.js/incremental-static-regeneration) incremental static regeneration
     * a remedy for long build time with large no. of pages
     * page is built once on request
     * it makes the recent changes much sooner available without the need to rebuilt the entire website
