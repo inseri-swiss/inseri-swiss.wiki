@@ -6,7 +6,7 @@
 - [[Requirements]]
     - [[Template|user story template]]
     - [[User stories]]
-- [[Non functional requirements]]
+- [[Open questions]]
 - [[Technology evaluation]]
     - [[Backend | Technology evaluation#backend-technologies]]
     - [[Runtime | Technology evaluation#runtime-technologies]]

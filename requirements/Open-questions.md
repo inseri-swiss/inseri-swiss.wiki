@@ -1,12 +1,12 @@
-## open questions
-## functional requirements
+## Open questions
+### Functional requirements
 * Who can run a code?
 * Which programming languages are supported?
 * Which devices are supported (Desktop/Tablet/Phones)?
 * Which browser are supported (modern Chrome, Firefox, ...)?
 * Where can the data be stored (Only CH, Europe, anywhere)?
 
-## Non-functional requirements
+### Non-functional requirements
 * How many concurrent users are expected visiting webpage?
 * How many concurrent users are expected running code?
 * How long can a code run (on server-side)?
