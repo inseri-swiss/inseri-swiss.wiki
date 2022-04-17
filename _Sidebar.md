@@ -14,3 +14,4 @@
     - [[Storage | Technology evaluation#storage-technologies]]
     - [[Container Registry | Technology evaluation#container-registry-technologies]]
 - [[Domain model]]
+- [[Design drafts]]

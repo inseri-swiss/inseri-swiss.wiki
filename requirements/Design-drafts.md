@@ -1,0 +1,3 @@
+## Jupyter draft
+In this design draft, the big jupyter ecosystem is embraced and utilized. The main idea is to turn jupyter notebook/lab into static web pages and to attach a citeable identifier on these web pages. Each jupyter notebook/lab is turned into container image, so that a jupyter server can be started on demand. There is a lanuch button to start a jupyter server on each dataset page. As an incentive for joining inseri.swiss, GPU-powered jupyter server are only available for members. To enable search functionality and dataset creation, a separate SPA website is still needed.
+![jupyter draft](requirements/jupyter_draft.png)
