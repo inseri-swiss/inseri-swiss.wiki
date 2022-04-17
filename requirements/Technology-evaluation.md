@@ -3,7 +3,7 @@
 * Frontend: application which runs on client-side/browser and renders UI
 * Runtime: runtime platform for executing diverse programming languages
 * Storage: service that stores large file as single object
-* Search Engine: software that offers full-text search
+* Container Registry: software that manages docker images
 
 ## Backend Technologies
 * [Dryad](https://github.com/CDL-Dryad/dryad-app)
@@ -111,7 +111,7 @@ Invenio framework is used by many other projects and is built very modular. In a
     * [examples](https://voila-gallery.org/)
     * it still requires Jupyter server
 * [Jupyterbook](https://jupyterbook.org/)
-    * it is SSG and not a service like gitbooks
+    * it is SSG and not a service like gitbook
     * it is not part of jupyter community
     * it turns jupyter notebook to static web pages
     * executable content can be embedded into content through [various techniques](https://jupyterbook.org/content/executable/index.html)
@@ -119,7 +119,31 @@ Invenio framework is used by many other projects and is built very modular. In a
         * it is an experimental feature
         * it still requires Jupyter server
 ## Storage Technologies
-* cloud service
-    * AWS S3, ...
-* switch object storage
-* minio
+* diverse cloud service: [AWS S3](https://aws.amazon.com/s3/), [Azure Files](https://azure.microsoft.com/en-us/services/storage/files/#overview), [Google cloud storage](https://cloud.google.com/storage)
+* [switch object storage](https://help.switch.ch/engines/documentation/object-storage/) with S3-compatible
+* [minio](https://min.io/) can be run locally with S3-compatible
+
+### Conclusion
+As long as we develop against S3 protocol, we can seamlessly change between different storage services.
+
+## Container Registry Technologies
+* Github/Gitlab container registry
+    * free
+    * however, it is designed to store repo-related images
+* Docker Hub: [free tier](https://www.docker.com/pricing/)
+    * 100 pulls per 6 hours for anonymous users
+* Google Container Registry, Azure Container Registry, AWS Elastic Container Registry
+    * better pricing
+* [docker registry](https://hub.docker.com/_/registry)
+    * self-hosted
+* [Habor](https://goharbor.io/)
+    * self-hosted
+    * cncf graduated project
+    * vulnerability scanning
+    * and much more features
+* [Quay](https://www.projectquay.io/)
+    * self-hosted
+    * poor documentation
+    * developed by Red Hat
+
+
