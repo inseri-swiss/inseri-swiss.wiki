@@ -9,4 +9,8 @@
 - [[Non functional requirements]]
 - [[Technology evaluation]]
     - [[Backend | Technology evaluation#backend-technologies]]
+    - [[Runtime | Technology evaluation#runtime-technologies]]
+    - [[Frontend | Technology evaluation#frontend-technologies]]
+    - [[Storage | Technology evaluation#storage-technologies]]
+    - [[Container Registry | Technology evaluation#container-registry-technologies]]
 - [[Domain model]]

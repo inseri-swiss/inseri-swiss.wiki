@@ -134,7 +134,7 @@ As long as we develop against S3 protocol, we can seamlessly change between diff
     * 100 pulls per 6 hours for anonymous users
 * Google Container Registry, Azure Container Registry, AWS Elastic Container Registry
     * better pricing
-* [docker registry](https://hub.docker.com/_/registry)
+* [Docker registry](https://hub.docker.com/_/registry)
     * self-hosted
 * [Habor](https://goharbor.io/)
     * self-hosted
