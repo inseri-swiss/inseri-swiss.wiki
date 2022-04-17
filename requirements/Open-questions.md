@@ -15,4 +15,4 @@
 * How fast should take a search query?
 * What is the guaranteed uptime?
 * How many datasets are expected?
-    * Zenodo has 2.4 million records
+    * Zenodo has 2.4 million public records
