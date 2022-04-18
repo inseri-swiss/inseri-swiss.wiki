@@ -15,6 +15,12 @@
     * it uses apache solr as full-text search engine
     * it saves on [Merritt](https://merritt.cdlib.org/), which is digital preservation repository by University of California Curation Center (UC3)
     * average documentation [see docs](https://github.com/CDL-Dryad/dryad-app/tree/main/documentation)
+* [Hyrax](https://github.com/samvera/hyrax)
+    * it is built using ruby on rails
+    * it uses apache solr as full-text search engine
+    * it is built on top of [Samvera](https://samvera.org/samvera-open-source-repository-framework/)
+    * good documentation
+    * it used mainly by [American Universities/institutions](https://samvera.org/samvera-open-source-repository-framework/applications-demos/)
 * [Invenio Framework](https://inveniosoftware.org/products/framework/)
     * it is used by zenodo.org, edudoc.ch, and [more](https://inveniosoftware.org/showcase/)
     * is built using flask and python
@@ -30,9 +36,9 @@
     * is built using flask and python
 
 ### Conclusion
-Dryad is built using Ruby on Rails and no one within the team has experience with the programming language ruby. Furthermore, Dyrad seems to be a specific implementation for UC3 because it uses Merritt to store.
+Dryad and Hyrax are built using Ruby on Rails and no one within the team has experience with the programming language ruby.
 
-Invenio framework is used by many other projects and is built very modular. In addition, is uses python as programming language.
+Invenio framework uses python as programming language. Furthermore, is built very modular.
 
 ## Runtime Technologies
 * [Microservice](https://martinfowler.com/articles/microservices.html)
