@@ -4,11 +4,12 @@
 * Which programming languages are supported?
 * Which devices are supported (Desktop/Tablet/Phones)?
 * Which browser are supported (modern Chrome, Firefox, ...)?
-* Where can the data be stored (Only CH, Europe, anywhere)?
+* **Do we accept sensitive data?**
+* **Where can the data be stored (Only CH, Europe, anywhere)?**
 
 ### Non-functional requirements
-* How many concurrent users are expected visiting webpage?
-* How many concurrent users are expected running code?
+* How many concurrent users are expected that are visiting webpage?
+* How many concurrent users are expected that are running code?
 * How long can a code run (on server-side)?
 * How many times can code be invoked?
 * How fast should load a publication page?

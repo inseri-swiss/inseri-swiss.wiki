@@ -1,6 +1,6 @@
 ## Technology Categories
 * Backend: application which runs on server-side and handles business logic
-* Frontend: application which runs on client-side/browser and renders UI
+* Frontend: application that renders UI elements
 * Runtime: runtime platform for executing diverse programming languages
 * Storage: service that stores large file as single object
 * Container Registry: software that manages docker images
@@ -119,9 +119,9 @@ Invenio framework is used by many other projects and is built very modular. In a
         * it is an experimental feature
         * it still requires Jupyter server
 ## Storage Technologies
-* diverse cloud service: [AWS S3](https://aws.amazon.com/s3/), [Azure Files](https://azure.microsoft.com/en-us/services/storage/files/#overview), [Google cloud storage](https://cloud.google.com/storage)
-* [switch object storage](https://help.switch.ch/engines/documentation/object-storage/) with S3-compatible
-* [minio](https://min.io/) can be run locally with S3-compatible
+* diverse cloud service: [AWS S3](https://aws.amazon.com/s3/), [Azure Files](https://azure.microsoft.com/en-us/services/storage/files/#overview)(no support for S3-protocol) , [Google cloud storage](https://cloud.google.com/storage) (indirectly supports S3-protocol)
+* [switch object storage](https://help.switch.ch/engines/documentation/object-storage/) is S3-compatible
+* [minio](https://min.io/) can be run locally and supports S3-protocol
 
 ### Conclusion
 As long as we develop against S3 protocol, we can seamlessly change between different storage services.
