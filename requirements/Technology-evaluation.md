@@ -4,6 +4,7 @@
 * Runtime: runtime platform for executing diverse programming languages
 * Storage: service that stores large file as single object
 * Container Registry: software that manages docker images
+* PID: Persistent identifier (PID) is a long-lasting reference to a document, file or webpage which is suitable for citation.
 
 ## Backend Technologies
 * [Dryad](https://github.com/CDL-Dryad/dryad-app)
@@ -152,4 +153,32 @@ As long as we develop against S3 protocol, we can seamlessly change between diff
     * poor documentation
     * developed by Red Hat
 
+## PID Technologies
+[DOI](https://support.datacite.org/docs/doi-basics): digital object identifier
+* based on [handle system](https://en.wikipedia.org/wiki/Handle_System)
+* format `https://doi.org/10.5281/zenodo.6466120`
+    * proxy `doi.org`:
+        * it is not part of DOI specification
+        * however, it's recommended to display as permalink
+    * prefix `10.5281`: 
+        * is namespace
+        * one prefix per repository
+    * suffix: `zenodo.6466120`
+        * case-insensitive
+        * it can be almost any string
+* [pricing](https://datacite.org/feemodel.html) by datacite
 
+[ARK](https://arks.org/about/): archival resource key
+* format `https://n2t.net/ark:/12148/btv1b8449691v/f29`
+    * NMA: Name Mapping Authority `n2t.net` aka resolver
+    * NAAN: Name Assigning Authority Number `12148`
+        * unique identifier of the organization
+    * Name `btv1b8449691v` 
+        * for the object
+    * Qualifier `f29`
+        * optional
+        * to access hierarchical subcomponents
+        * to access variants (versions, languages, formats) 
+* References:
+    * [ARK Identifiers FAQ](https://wiki.lyrasis.org/display/ARKs/ARK+Identifiers+FAQ)
+    * [ARKetype](https://vimeo.com/505177383)
