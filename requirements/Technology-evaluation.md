@@ -154,6 +154,10 @@ As long as we develop against S3 protocol, we can seamlessly change between diff
     * developed by Red Hat
 
 ## PID Technologies
+open questions
+* do metadata play big role? (for harvesting?)
+    * https://www.crossref.org/documentation/metadata/
+
 [DOI](https://support.datacite.org/docs/doi-basics): digital object identifier
 * based on [handle system](https://en.wikipedia.org/wiki/Handle_System)
 * format `https://doi.org/10.5281/zenodo.6466120`
@@ -166,19 +170,34 @@ As long as we develop against S3 protocol, we can seamlessly change between diff
     * suffix: `zenodo.6466120`
         * case-insensitive
         * it can be almost any string
-* [pricing](https://datacite.org/feemodel.html) by datacite
+* for data DOI: datacite.org: [pricing](https://datacite.org/feemodel.html)
+* ISO standard and well-established
 
 [ARK](https://arks.org/about/): archival resource key
 * format `https://n2t.net/ark:/12148/btv1b8449691v/f29`
-    * NMA: Name Mapping Authority `n2t.net` aka resolver
+    * NMA: Name Mapping Authority `n2t.net` 
+        * resolver
     * NAAN: Name Assigning Authority Number `12148`
         * unique identifier of the organization
-    * Name `btv1b8449691v` 
+    * Name: `btv1b8449691v` 
         * for the object
-    * Qualifier `f29`
+    * Shoulder: `bt`
+        * sub-namespace 
+        * for further subdivisions
+    * Qualifier: `f29`
         * optional
         * to access hierarchical subcomponents
-        * to access variants (versions, languages, formats) 
+        * to access variants (versions, languages, formats)
+* metadata
+    * add at end `??` to see metadata
+    * `https://n2t.net/ark:/67531/metadc107835/??`
+* [suffix-passthrough](https://n2t.net/e/suffix_passthrough.html)
+    * suffix is kept
+    * from `http://n2t.net/ark:/12345/x98765/study92/location18/day96.xlsx`
+    * to `http://datazoo.example.com/carbon288/study92/location18/day96.xlsx`
+* hyphens `-` are ignored
+    * from `ark:/12345/141e86dc-d396-4e59-bbc2-4c3bf5326152`
+    * becomes `ark:/12345/141e86dcd3964e59bbc24c3bf5326152`
 * References:
     * [ARK Identifiers FAQ](https://wiki.lyrasis.org/display/ARKs/ARK+Identifiers+FAQ)
     * [ARKetype](https://vimeo.com/505177383)

@@ -13,5 +13,6 @@
     - [[Frontend | Technology evaluation#frontend-technologies]]
     - [[Storage | Technology evaluation#storage-technologies]]
     - [[Container Registry | Technology evaluation#container-registry-technologies]]
+    - [[Persistent Identifier | Technology evaluation#pid-technologies]]
 - [[Domain model]]
 - [[Design drafts]]
