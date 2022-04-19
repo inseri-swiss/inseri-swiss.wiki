@@ -16,12 +16,18 @@
     * it uses apache solr as full-text search engine
     * it saves on [Merritt](https://merritt.cdlib.org/), which is digital preservation repository by University of California Curation Center (UC3)
     * average documentation [see docs](https://github.com/CDL-Dryad/dryad-app/tree/main/documentation)
-* [Hyrax](https://github.com/samvera/hyrax)
+* [Hyrax](https://github.com/samvera/hyrax)/[Hyku](https://github.com/samvera/hyku)
     * it is built using ruby on rails
     * it uses apache solr as full-text search engine
     * it is built on top of [Samvera](https://samvera.org/samvera-open-source-repository-framework/)
     * good documentation
     * it used mainly by [American Universities/institutions](https://samvera.org/samvera-open-source-repository-framework/applications-demos/)
+* [Dataverse](https://github.com/IQSS/dataverse)
+    * it is built using Java
+    * it used by [Harvard](https://dataverse.harvard.edu/) and more
+    * good [documentation](https://guides.dataverse.org/en/latest/developers/index.html)
+    * it uses apache solr as full-text search engine
+    * low unit test coverage 19%
 * [Invenio Framework](https://inveniosoftware.org/products/framework/)
     * it is used by zenodo.org, edudoc.ch, and [more](https://inveniosoftware.org/showcase/)
     * is built using flask and python
