@@ -125,6 +125,7 @@ Invenio framework uses python as programming language. Furthermore, is built ver
     * it still requires Jupyter server
 * [Jupyterbook](https://jupyterbook.org/)
     * it is SSG and not a service like gitbook
+    * it uses [Spinx](https://www.sphinx-doc.org/en/master/) for SSG
     * it is not part of jupyter community
     * it turns jupyter notebook to static web pages
     * executable content can be embedded into content through [various techniques](https://jupyterbook.org/content/executable/index.html)
