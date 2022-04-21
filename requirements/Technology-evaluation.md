@@ -126,13 +126,17 @@ Invenio framework uses python as programming language. Furthermore, is built ver
     * it still requires Jupyter server
 * [Jupyterbook](https://jupyterbook.org/)
     * it is SSG and not a service like gitbook
-    * it uses [Spinx](https://www.sphinx-doc.org/en/master/) for SSG
+    * it uses [Sphinx](https://www.sphinx-doc.org/en/master/) for SSG
     * it is not part of jupyter community
     * it turns jupyter notebook to static web pages
     * executable content can be embedded into content through [various techniques](https://jupyterbook.org/content/executable/index.html)
     * [executable code cell](https://jupyterbook.org/interactive/thebe.html)
         * it is an experimental feature
         * it still requires Jupyter server
+    * customization
+        * since jupyterbook is just [distribution of sphinx](https://jupyterbook.org/explain/sphinx.html), it can be extended with [sphinx extension](https://www.sphinx-doc.org/en/master/usage/extensions/index.html)
+        * to change visual design, custom theme must be selected such as `quantecon_book_theme` or [sphinx-book-theme](https://github.com/executablebooks/sphinx-book-theme/)
+
 ## Storage Technologies
 * diverse cloud service: [AWS S3](https://aws.amazon.com/s3/), [Azure Files](https://azure.microsoft.com/en-us/services/storage/files/#overview)(no support for S3-protocol) , [Google cloud storage](https://cloud.google.com/storage) (indirectly supports S3-protocol)
 * [switch object storage](https://help.switch.ch/engines/documentation/object-storage/) is S3-compatible
