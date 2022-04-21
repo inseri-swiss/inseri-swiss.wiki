@@ -4,6 +4,7 @@
 * Runtime: runtime platform for executing diverse programming languages
 * Storage: service that stores large file as single object
 * Container Registry: software that manages docker images
+* Job Scheduler: processes heavy tasks with a pool of workers asynchronously
 * PID: Persistent identifier (PID) is a long-lasting reference to a document, file or webpage which is suitable for citation.
 
 ## Backend Technologies
@@ -159,6 +160,16 @@ As long as we develop against S3 protocol, we can seamlessly change between diff
     * self-hosted
     * poor documentation
     * developed by Red Hat
+
+## Job Scheduler Technologies
+* [Jenkins](https://www.jenkins.io/)
+    * protocol is lanugage-agnostic
+* [Celery](https://docs.celeryq.dev)
+    * used with RabbitMQ and Redis
+    * protocol is lanugage-agnostic
+* [RQ](https://python-rq.org/)
+    * used with Redis
+    * python-specific
 
 ## PID Technologies
 open questions
