@@ -143,6 +143,7 @@ Invenio framework uses python as programming language. Furthermore, is built ver
 * diverse cloud service: [AWS S3](https://aws.amazon.com/s3/), [Azure Files](https://azure.microsoft.com/en-us/services/storage/files/#overview)(no support for S3-protocol) , [Google cloud storage](https://cloud.google.com/storage) (indirectly supports S3-protocol)
 * [switch object storage](https://help.switch.ch/engines/documentation/object-storage/) is S3-compatible
 * [minio](https://min.io/) can be run locally and supports S3-protocol
+* openstack [swift](https://docs.openstack.org/swift/latest/s3_compat.html) supports S3-protocol
 
 ### Conclusion
 As long as we develop against S3 protocol, we can seamlessly change between different storage services.
