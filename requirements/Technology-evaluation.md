@@ -180,8 +180,8 @@ As long as we develop against S3 protocol, we can seamlessly change between diff
 
 ## PID Technologies
 open questions
-* do metadata play big role? (for harvesting?)
-    * https://www.crossref.org/documentation/metadata/
+* [x] do metadata play big role? (for harvesting?)
+    * according Florian from UB UZH, the metadata of digital object can already be found in the catalogue. That's why he considers that metadata in PID are complementary. (for full conversation ask Aru)
 
 [DOI](https://support.datacite.org/docs/doi-basics): digital object identifier
 * based on [handle system](https://en.wikipedia.org/wiki/Handle_System)
