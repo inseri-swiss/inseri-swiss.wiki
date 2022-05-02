@@ -17,3 +17,6 @@
         * all items on left sidebar 
         * chapters are visible
         * when clicked on chapter item, then show only section items
+
+Dataset layout
+![layout](requirements/layout1.png)
