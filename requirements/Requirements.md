@@ -1,21 +1,27 @@
 ## Inseri's primary goals
 * to publish scientific software online in following ways:
-    * **open**
-    * **citable**
-    * **executable**
-    * **reproducible**
+    * open
+    * citable
+    * executable
 * so that software can be re-used by any researcher effortlessly
+* to combine softwares
+* to facilitate binding of external data sources
+* to visualize quantitative data with charts
 * practical reproducibility: enabling others to reproduce results without difficulty [2]
 ## Open-Access aim [1]:
-* to make scholarly literature *freely accessible* and *reusable* for everyone
-* that is, free of charge and, as far as possible, *free of technical* and *legal barriers*
+* to make scholarly literature **freely accessible** and **reusable** for everyone
+* that is, free of charge and, as far as possible, **free of technical** and **legal barriers**
 
 ## Actors
-* author:
-    * publishes scientific software
-    * publishes quantitative data with interactive widgets
+* scientific software developer:
+    * creates a web compoment wrapping the own software so that it is accessible through web
+* reseacher:
+    * does research using components
+    * connects to external data source
+    * transforms the incoming data from data source
+    * visualizes the research output using charts
 * visitor (unregistered): 
-    * finds publication
+    * finds research publication
     * tweaks parameters and re-runs the code with limited computing power
     * modifies code and re-runs the code with limited computing power
 * user (registered)
