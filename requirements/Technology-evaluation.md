@@ -43,10 +43,6 @@
     * the source code is closed 
     * is built using flask and python
 
-### Conclusion
-Dryad and Hyrax are built using Ruby on Rails and no one within the team has experience with the programming language ruby.
-
-Invenio framework uses python as programming language. Furthermore, is built very modular.
 
 ## Runtime Technologies
 * [Microservice](https://martinfowler.com/articles/microservices.html)
@@ -138,6 +134,8 @@ Invenio framework uses python as programming language. Furthermore, is built ver
     * customization
         * since jupyterbook is just [distribution of sphinx](https://jupyterbook.org/explain/sphinx.html), it can be extended with [sphinx extension](https://www.sphinx-doc.org/en/master/usage/extensions/index.html)
         * to change visual design, custom theme must be selected such as `quantecon_book_theme` or [sphinx-book-theme](https://github.com/executablebooks/sphinx-book-theme/)
+* [Webcomponents](https://www.webcomponents.org/introduction)
+    * Framework Agnostic
 
 ## Storage Technologies
 * diverse cloud service: [AWS S3](https://aws.amazon.com/s3/), [Azure Files](https://azure.microsoft.com/en-us/services/storage/files/#overview)(no support for S3-protocol) , [Google cloud storage](https://cloud.google.com/storage) (indirectly supports S3-protocol)
