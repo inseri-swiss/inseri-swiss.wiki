@@ -1,4 +1,5 @@
 ## Inseri's primary goals
+* to build frontend easily
 * to publish scientific software online in following ways:
     * open
     * citable

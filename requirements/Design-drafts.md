@@ -1,3 +1,6 @@
+# Architectural Design
+
+> rework is needed
 ## In General
 * Yellow components require self implementation in terms of programming.
 * Note that each compoment requires certain amount of configuration.

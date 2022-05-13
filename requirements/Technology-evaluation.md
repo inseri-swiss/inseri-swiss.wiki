@@ -75,6 +75,14 @@
         * mybinder.org turns git repo into publicly spawnable server instance
 
 ## Frontend Technologies
+
+### Criteria
+* familiarity
+* intuitive UX
+* complex charts
+* interactivity
+* opinionated (with good defaults value)
+
 ### Rendering Types
 * References [Gatsby Guide](https://www.gatsbyjs.com/docs/conceptual/rendering-options/), [Nextjs Guide](https://www.youtube.com/watch?v=eMwTEo6AjDc), [Vuejs Guide](https://vuejs.org/guide/scaling-up/ssr.html)
 * CSP: client-side rendering
@@ -136,6 +144,15 @@
         * to change visual design, custom theme must be selected such as `quantecon_book_theme` or [sphinx-book-theme](https://github.com/executablebooks/sphinx-book-theme/)
 * [Webcomponents](https://www.webcomponents.org/introduction)
     * Framework Agnostic
+* [Dash](https://plotly.com/dash/)
+    * Built on top of Plotly.js, React and Flask
+* [R-shiny](https://shiny.rstudio.com/)
+* [React & Pyodide](https://blog.pyodide.org/posts/react-in-python-with-pyodide/)
+    * how to write a react app with python
+
+### Charts
+* [Plotly](https://plotly.com/python/)
+* [Bokeh](https://docs.bokeh.org/en/latest/)
 
 ## Storage Technologies
 * diverse cloud service: [AWS S3](https://aws.amazon.com/s3/), [Azure Files](https://azure.microsoft.com/en-us/services/storage/files/#overview)(no support for S3-protocol) , [Google cloud storage](https://cloud.google.com/storage) (indirectly supports S3-protocol)
