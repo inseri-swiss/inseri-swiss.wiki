@@ -57,6 +57,12 @@
         * source code is executed once
         * the result is returned
     * Podman can be run rootless
+* Serverless platform / FAAS (function as a service) on k8s
+    * think of AWS lambda λ
+    * [article](https://www.cncf.io/blog/2020/04/13/serverless-open-source-frameworks-openfaas-knative-more/) for comparison
+    * [openfaas](https://www.openfaas.com/)
+    * [OpenWhisk](https://openwhisk.apache.org/)
+    * [Knative](https://knative.dev/docs/)
 * Webassembly
     * enables to execute low-level code across different browsers
     * however, not every programming language can be run with webassembly
