@@ -156,9 +156,12 @@
 * [React & Pyodide](https://blog.pyodide.org/posts/react-in-python-with-pyodide/)
     * how to write a react app with python
 
-### Charts
+### noteworthy libraries/references
 * [Plotly](https://plotly.com/python/)
 * [Bokeh](https://docs.bokeh.org/en/latest/)
+* [js grids](https://bashooka.com/coding/10-best-javascript-grid-layout-libraries/)
+    * [Muuri](https://muuri.dev/): dragable, auto-adjusting grid
+* [D3 Gallery](https://d3-graph-gallery.com/) charts created with D3.js
 
 ## Storage Technologies
 * diverse cloud service: [AWS S3](https://aws.amazon.com/s3/), [Azure Files](https://azure.microsoft.com/en-us/services/storage/files/#overview)(no support for S3-protocol) , [Google cloud storage](https://cloud.google.com/storage) (indirectly supports S3-protocol)
