@@ -29,6 +29,32 @@
     * tweaks parameters and re-runs the code
     * modifies code and re-runs the code
 
+## [Draft 3] User stories overview
+1. user logs in with email 
+1. user logs in with switch eduid [optional]
+1. user creates project
+1. user archives project
+1. user exports project
+1. user deletes project
+1. user creates page
+1. user duplicates existing page
+1. user re-arranges pages
+1. user edits page
+1. user deletes page
+1. user publishes project/page (not sure which one?)
+1. user previews page
+1. user uploads files
+1. user adds new data source
+1. user adds new apps with drag & drop
+1. user re-arranges apps
+1. user views dataflow
+1. user adds data source / file as input with drag & drop 
+1. user writes python code for data transformation
+1. visitor browses published projects
+1. visitor registers new account
+1. visitor views dataflow
+
+
 ## [Draft 2] User stories overview
 * US1: actor logs in with email 
 * US2: actor logs in with switch eduid [optional]
