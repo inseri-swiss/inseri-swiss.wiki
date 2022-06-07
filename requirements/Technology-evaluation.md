@@ -82,13 +82,6 @@
 
 ## Frontend Technologies
 
-### Criteria
-* familiarity
-* intuitive UX
-* complex charts
-* interactivity
-* opinionated (with good defaults value)
-
 ### Rendering Types
 * References [Gatsby Guide](https://www.gatsbyjs.com/docs/conceptual/rendering-options/), [Nextjs Guide](https://www.youtube.com/watch?v=eMwTEo6AjDc), [Vuejs Guide](https://vuejs.org/guide/scaling-up/ssr.html)
 * CSP: client-side rendering
