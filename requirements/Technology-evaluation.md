@@ -156,6 +156,8 @@
     * [Muuri](https://muuri.dev/): dragable, auto-adjusting grid
 * [D3 Gallery](https://d3-graph-gallery.com/) charts created with D3.js
 * [Network Graph](https://bl.ocks.org/emeeks/f2f6883ac7c965d09b90) How to create interactive network graph
+* [Vega](https://vega.github.io/vega/): visualization specification
+    * [Vega lite](https://vega.github.io/vega-lite/examples/): more concise, declarative JSON syntax
 
 ## Storage Technologies
 * diverse cloud service: [AWS S3](https://aws.amazon.com/s3/), [Azure Files](https://azure.microsoft.com/en-us/services/storage/files/#overview)(no support for S3-protocol) , [Google cloud storage](https://cloud.google.com/storage) (indirectly supports S3-protocol)
