@@ -31,26 +31,28 @@
 
 ## [Draft 3] User stories overview
 1. user logs in with email 
-1. user logs in with switch eduid [optional]
+1. user logs in with switch eduid [optional] Andrei: Not optional - a must
 1. user creates project
 1. user archives project
-1. user exports project
+1. user exports project - Andrei: should we allow any public project to be exported? - This can be handy to easily reuse (by importing) any public project
+1. user imports project from the export - Andrei: new item - the ids are updated - should I move it down?
 1. user deletes project
 1. user creates page
 1. user duplicates existing page
 1. user re-arranges pages
 1. user edits page
 1. user deletes page
-1. user publishes project/page (not sure which one?)
+1. user publishes project/page (not sure which one?) Andrei: - Always a project. The permission is at the project level. A published project has also the data somehow accessible (we can see it in the dataflow). By exporting it one can have direct access.
 1. user previews page
 1. user uploads files
-1. user adds new data source
+1. user adds new external data source
 1. user adds new apps with drag & drop
-1. user re-arranges apps
+1. user re-arranges and re-sizes the apps - Andrei: small update
 1. user views dataflow
 1. user adds data source / file as input with drag & drop 
 1. user writes python code for data transformation
-1. visitor browses published projects
+1. visitor browses (filter and sort) published projects
+1. visitor exports a published project - Andrei: new item
 1. visitor registers new account
 1. visitor views dataflow
 
