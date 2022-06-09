@@ -38,6 +38,7 @@ MVP Phase:
 1. user duplicates existing page
 1. user re-arranges pages
 1. user edits page
+1. user saves page
 1. user deletes page
 1. user publishes project
 1. user previews page
