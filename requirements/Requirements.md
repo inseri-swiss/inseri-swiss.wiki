@@ -16,26 +16,16 @@
 1. Interactive online tool via visualization components (on the frontend)
 1. Data reuse and integration with other data sources via the public available RESTful API from the data provider
 1. Creation of own website for research output to complement the traditional output, i.e. the publication pdf
+
 ## Open-Access aim [1]:
 * to make scholarly literature **freely accessible** and **reusable** for everyone
 * that is, free of charge and, as far as possible, **free of technical** and **legal barriers**
 
-## Actors - TODO: not clear enough. It should be related to the primary goals and the visitor / user is generally a researcher.
+## Actors
 * scientific software developer:
     * creates a web component wrapping the own software so that it is accessible through web
-* researcher:
-    * does research using components
-    * connects to external data source
-    * connects to local data source
-    * transforms the incoming data from data source
-    * visualizes the research output using charts
-* visitor (unregistered): 
-    * finds research publication
-    * tweaks parameters and re-runs the code with limited computing power
-    * modifies code and re-runs the code with limited computing power
+* visitor (unregistered)
 * user (registered)
-    * tweaks parameters and re-runs the code
-    * modifies code and re-runs the code
 
 ## User stories overview
 MVP Phase:
