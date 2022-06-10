@@ -62,7 +62,8 @@ MVP Phase:
 1. visitor exports a published project
 1. visitor registers new account
 1. visitor views dataflow
-
+1. software developer creates app using inseri SDK (which enables not to have web framework knowledge)
+1. software developer adds new app without re-compiling inseri
 
 ## References
 * [1] [open access network](https://open-access.network) 
