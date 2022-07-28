@@ -1,7 +1,6 @@
 # Architectural Design
 
 ![stack](requirements/technologyStack.png)
-![stack](requirements/technologyStack2.png)
 
 ## Current Codebase
 
