@@ -1,1 +1,0 @@
-It is design as an WordPress Plugin.
