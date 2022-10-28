@@ -1,5 +1,4 @@
 # inseri.swiss
-- [[Introduction]]
 
 # History
 
