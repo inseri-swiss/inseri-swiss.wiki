@@ -1,1 +1,1 @@
-Welcome to the inseri wiki!
+Welcome to the inseri.swiss wiki!
