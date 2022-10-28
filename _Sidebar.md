@@ -1,4 +1,5 @@
 ## inseri core WP Design
+- [[General]]
 
 ## General
 - [[Mongodb backup instruction]]
