@@ -1,6 +1,4 @@
-# Live
-
-## inseri core WP Design
+# inseri.swiss
 - [[Introduction]]
 
 # History
