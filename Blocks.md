@@ -6,7 +6,7 @@ input examples:
 
 ```ts
 let input: Array<string>;
-input = ["option1", "option2", "option3"];
+input = ["option 1", "option 2", "option 3"];
 
 //or
 let input: Array<{ label: string; value: any }>;
@@ -16,3 +16,8 @@ input = [
     { label: "option 3", value: "Foo bar" },
 ];
 ```
+
+In the dropdown it is displayed:
+- option 1
+- option 2
+- option 3
