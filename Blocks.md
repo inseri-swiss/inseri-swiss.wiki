@@ -17,7 +17,29 @@ input = [
 ];
 ```
 
-In the dropdown it is displayed:
+Using json the first case is a 
+
+```json
+["option 1", "option 2", "option 3"]
+```
+and the dropdown corresponds to its elements which are also the block outputs
 - option 1
 - option 2
 - option 3
+
+For the second case the we have
+
+```json
+[{"label":"option 1","value":{"bar":11,"foo":3}},
+{"label":"option 2","value":42},
+{"label":"option 3","value":"Foo bar"}]
+```
+In the dropdown the `"label"` are displayed:
+- option 1
+- option 2
+- option 3
+
+while the "value" are the block output
+- `{"bar":11,"foo":3}` for option 1
+- `42` for option 2
+- `"Foo bar"` for option 3
