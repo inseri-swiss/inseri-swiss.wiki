@@ -39,7 +39,7 @@ In the dropdown the `"label"` are displayed:
 - option 2
 - option 3
 
-while the "value" are the block output
+while the `"value"` are the block output
 - `{"bar":11,"foo":3}` for option 1
 - `42` for option 2
 - `"Foo bar"` for option 3
