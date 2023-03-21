@@ -1,4 +1,4 @@
-Welcome to the inseri.swiss wiki!
+Welcome to the inseri.swiss wiki!  
 This is used as an internal document.
 
 ## Introduction
