@@ -1,3 +1,3 @@
-For the documentation please see [docs.inseri.swiss](https://docs.inseri.swiss/).
+inseri documentation is available at [docs.inseri.swiss](https://docs.inseri.swiss/).
 
 :warning: This wiki is not maintained.
